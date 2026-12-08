@@ -1,0 +1,43 @@
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/06 11:34:16 INFO Worker: Started daemon with process name: 6882@jin-VirtualBox
+26/12/06 11:34:16 INFO SignalUtils: Registering signal handler for TERM
+26/12/06 11:34:16 INFO SignalUtils: Registering signal handler for HUP
+26/12/06 11:34:16 INFO SignalUtils: Registering signal handler for INT
+26/12/06 11:34:16 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/06 11:34:16 INFO SecurityManager: Changing view acls to: jin
+26/12/06 11:34:16 INFO SecurityManager: Changing modify acls to: jin
+26/12/06 11:34:16 INFO SecurityManager: Changing view acls groups to: 
+26/12/06 11:34:16 INFO SecurityManager: Changing modify acls groups to: 
+26/12/06 11:34:16 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: jin; groups with view permissions: EMPTY; users with modify permissions: jin; groups with modify permissions: EMPTY
+26/12/06 11:34:16 INFO Utils: Successfully started service 'sparkWorker' on port 46511.
+26/12/06 11:34:16 INFO Worker: Worker decommissioning not enabled.
+26/12/06 11:34:17 INFO Worker: Starting Spark worker 127.0.0.1:46511 with 1 cores, 1024.0 MiB RAM
+26/12/06 11:34:17 INFO Worker: Running Spark version 3.5.3
+26/12/06 11:34:17 INFO Worker: Spark home: /home/jin/.local/lib/python3.10/site-packages/pyspark
+26/12/06 11:34:17 INFO ResourceUtils: ==============================================================
+26/12/06 11:34:17 INFO ResourceUtils: No custom resources configured for spark.worker.
+26/12/06 11:34:17 INFO ResourceUtils: ==============================================================
+26/12/06 11:34:17 INFO JettyUtils: Start Jetty 127.0.0.1:8082 for WorkerUI
+26/12/06 11:34:17 INFO Utils: Successfully started service 'WorkerUI' on port 8082.
+26/12/06 11:34:17 INFO WorkerWebUI: Bound WorkerWebUI to 127.0.0.1, and started at http://localhost:8082
+26/12/06 11:34:17 INFO Worker: Connecting to master 127.0.0.1:7077...
+26/12/06 11:34:17 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 106 ms (0 ms spent in bootstraps)
+26/12/06 11:34:17 INFO Worker: Successfully registered with master spark://127.0.0.1:7077
+26/12/06 11:34:29 INFO Worker: Asked to launch executor app-20261206113428-0000/0 for AprioriSpark
+26/12/06 11:34:29 INFO SecurityManager: Changing view acls to: jin
+26/12/06 11:34:29 INFO SecurityManager: Changing modify acls to: jin
+26/12/06 11:34:29 INFO SecurityManager: Changing view acls groups to: 
+26/12/06 11:34:29 INFO SecurityManager: Changing modify acls groups to: 
+26/12/06 11:34:29 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: jin; groups with view permissions: EMPTY; users with modify permissions: jin; groups with modify permissions: EMPTY
+26/12/06 11:34:29 INFO ExecutorRunner: Launch command: "/home/jin/.local/opt/jdk-17.0.2/bin/java" "-cp" "/home/jin/.local/lib/python3.10/site-packages/pyspark/conf:/home/jin/.local/lib/python3.10/site-packages/pyspark/jars/*" "-Xmx512M" "-Dspark.driver.port=34781" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@localhost:34781" "--executor-id" "0" "--hostname" "127.0.0.1" "--cores" "1" "--app-id" "app-20261206113428-0000" "--worker-url" "spark://Worker@127.0.0.1:46511" "--resourceProfileId" "0"
+26/12/06 11:34:58 INFO Worker: Asked to kill executor app-20261206113428-0000/0
+26/12/06 11:34:58 INFO ExecutorRunner: Runner thread for executor app-20261206113428-0000/0 interrupted
+26/12/06 11:34:58 INFO ExecutorRunner: Killing process!
+26/12/06 11:34:58 INFO Worker: Executor app-20261206113428-0000/0 finished with state KILLED exitStatus 143
+26/12/06 11:34:58 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/12/06 11:34:58 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20261206113428-0000, execId=0)
+26/12/06 11:34:58 INFO ExternalShuffleBlockResolver: Application app-20261206113428-0000 removed, cleanupLocalDirs = true
+26/12/06 11:34:58 INFO Worker: Cleaning up local directories for application app-20261206113428-0000
+26/12/06 11:34:58 ERROR Worker: RECEIVED SIGNAL TERM
+26/12/06 11:34:58 INFO ShutdownHookManager: Shutdown hook called
+26/12/06 11:34:58 INFO ShutdownHookManager: Deleting directory /tmp/spark-af7bf118-6b63-4a34-98ab-dfc3cbc21fab

@@ -1,0 +1,24 @@
+{
+  "implementation": "spark",
+  "master": "spark://127.0.0.1:7077",
+  "app_id": "app-20261206113428-0000",
+  "partitions": 4,
+  "transactions": 20000,
+  "distinct_items": 120,
+  "min_support": 0.04,
+  "min_count": 800,
+  "min_confidence": 0.8,
+  "frequent_itemsets": 630,
+  "rules": 3311,
+  "level_counts": {
+    "1": 60,
+    "2": 150,
+    "3": 200,
+    "4": 150,
+    "5": 60,
+    "6": 10
+  },
+  "runtime_sec": 32.392,
+  "itemsets_file": "results/spark_itemsets.txt",
+  "rules_file": "results/spark_rules.txt"
+}

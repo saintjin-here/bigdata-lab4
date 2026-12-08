@@ -1,0 +1,88 @@
+事务数=20000, 最小支持度计数=800
+  频繁 1-项集: 60 个
+  频繁 2-项集: 150 个
+  频繁 3-项集: 200 个
+  频繁 4-项集: 150 个
+  频繁 5-项集: 60 个
+  频繁 6-项集: 10 个
+频繁项集总数: 630
+关联规则总数: 3311
+串行运行时间: 14.108 s
+结果已写入: results/serial_itemsets.txt, results/serial_rules.txt
+集群就绪: Master=spark://127.0.0.1:7077, ALIVE Worker=1, 可用核数=1
+26/12/06 11:34:25 INFO SparkContext: Running Spark version 3.5.3
+26/12/06 11:34:25 INFO SparkContext: OS info Linux, 6.8.0-149-generic, amd64
+26/12/06 11:34:25 INFO SparkContext: Java version 17.0.2
+26/12/06 11:34:25 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/06 11:34:25 INFO ResourceUtils: ==============================================================
+26/12/06 11:34:25 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/06 11:34:25 INFO ResourceUtils: ==============================================================
+26/12/06 11:34:25 INFO SparkContext: Submitted application: AprioriSpark
+26/12/06 11:34:25 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/06 11:34:25 INFO ResourceProfile: Limiting resource is cpu
+26/12/06 11:34:25 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/06 11:34:26 INFO SecurityManager: Changing view acls to: jin
+26/12/06 11:34:26 INFO SecurityManager: Changing modify acls to: jin
+26/12/06 11:34:26 INFO SecurityManager: Changing view acls groups to: 
+26/12/06 11:34:26 INFO SecurityManager: Changing modify acls groups to: 
+26/12/06 11:34:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: jin; groups with view permissions: EMPTY; users with modify permissions: jin; groups with modify permissions: EMPTY
+26/12/06 11:34:26 INFO Utils: Successfully started service 'sparkDriver' on port 34781.
+26/12/06 11:34:26 INFO SparkEnv: Registering MapOutputTracker
+26/12/06 11:34:26 INFO SparkEnv: Registering BlockManagerMaster
+26/12/06 11:34:27 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/06 11:34:27 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/06 11:34:27 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/06 11:34:27 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-2f75a85f-915b-445d-9b14-5cdad43635ba
+26/12/06 11:34:27 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+26/12/06 11:34:27 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/06 11:34:27 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+26/12/06 11:34:28 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 165 ms (0 ms spent in bootstraps)
+26/12/06 11:34:28 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261206113428-0000
+26/12/06 11:34:28 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39549.
+26/12/06 11:34:28 INFO NettyBlockTransferService: Server created on localhost:39549
+26/12/06 11:34:28 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/06 11:34:28 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 39549, None)
+26/12/06 11:34:28 INFO BlockManagerMasterEndpoint: Registering block manager localhost:39549 with 117.0 MiB RAM, BlockManagerId(driver, localhost, 39549, None)
+26/12/06 11:34:28 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 39549, None)
+26/12/06 11:34:28 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 39549, None)
+26/12/06 11:34:29 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261206113428-0000/0 on worker-20261206113417-127.0.0.1-46511 (127.0.0.1:46511) with 1 core(s)
+26/12/06 11:34:29 INFO StandaloneSchedulerBackend: Granted executor ID app-20261206113428-0000/0 on hostPort 127.0.0.1:46511 with 1 core(s), 512.0 MiB RAM
+26/12/06 11:34:29 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261206113428-0000/0 is now RUNNING
+26/12/06 11:34:29 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+事务数=20000, 最小支持度计数=800, 分区数=4
+Spark master=spark://127.0.0.1:7077
+  频繁 1-项集: 60 个
+  频繁 2-项集: 150 个
+  频繁 3-项集: 200 个
+  频繁 4-项集: 150 个
+  频繁 5-项集: 60 个
+  频繁 6-项集: 10 个
+频繁项集总数: 630
+关联规则总数: 3311
+并行运行时间: 32.392 s
+结果已写入: results/spark_itemsets.txt, results/spark_rules.txt
+实验四 串行实现与 Spark 并行实现结果对比
+====================================================
+频繁项集:
+  串行文件 serial_itemsets.txt: 630 行, MD5=d8346931ff7080486bb2d77e3eef8e39
+  并行文件 spark_itemsets.txt: 630 行, MD5=d8346931ff7080486bb2d77e3eef8e39
+  对比结果: 完全一致
+
+关联规则:
+  串行文件 serial_rules.txt: 3311 行, MD5=34810371f74b464e4b901d2f12760c0a
+  并行文件 spark_rules.txt: 3311 行, MD5=34810371f74b464e4b901d2f12760c0a
+  对比结果: 完全一致
+
+关键指标对比:
+  事务数: 串行=20000, 并行=20000
+  最小支持度计数: 串行=800, 并行=800
+  频繁项集总数: 串行=630, 并行=630
+  关联规则总数: 串行=3311, 并行=3311
+
+串行运行时间: 14.108 s
+并行运行时间: 32.392 s (master=spark://127.0.0.1:7077, 4 个分区)
+
+总体结论: 两种实现结果完全一致
+
+已停止 Spark Worker (PID 6882)
+已停止 Spark Master (PID 6842)

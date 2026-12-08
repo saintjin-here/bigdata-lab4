@@ -1,0 +1,51 @@
+26/12/06 11:28:38 INFO SparkContext: Running Spark version 3.5.3
+26/12/06 11:28:38 INFO SparkContext: OS info Linux, 6.8.0-149-generic, amd64
+26/12/06 11:28:38 INFO SparkContext: Java version 17.0.2
+26/12/06 11:28:38 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/06 11:28:38 INFO ResourceUtils: ==============================================================
+26/12/06 11:28:38 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/06 11:28:38 INFO ResourceUtils: ==============================================================
+26/12/06 11:28:38 INFO SparkContext: Submitted application: AprioriSpark
+26/12/06 11:28:38 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/06 11:28:38 INFO ResourceProfile: Limiting resource is cpu
+26/12/06 11:28:38 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/06 11:28:38 INFO SecurityManager: Changing view acls to: jin
+26/12/06 11:28:38 INFO SecurityManager: Changing modify acls to: jin
+26/12/06 11:28:38 INFO SecurityManager: Changing view acls groups to: 
+26/12/06 11:28:38 INFO SecurityManager: Changing modify acls groups to: 
+26/12/06 11:28:38 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: jin; groups with view permissions: EMPTY; users with modify permissions: jin; groups with modify permissions: EMPTY
+26/12/06 11:28:39 INFO Utils: Successfully started service 'sparkDriver' on port 33447.
+26/12/06 11:28:39 INFO SparkEnv: Registering MapOutputTracker
+26/12/06 11:28:39 INFO SparkEnv: Registering BlockManagerMaster
+26/12/06 11:28:39 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/06 11:28:39 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/06 11:28:39 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/06 11:28:39 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-453331df-1c71-470d-981c-7f5e341bdc6d
+26/12/06 11:28:39 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+26/12/06 11:28:39 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/06 11:28:39 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+26/12/06 11:28:39 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 39 ms (0 ms spent in bootstraps)
+26/12/06 11:28:39 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261206112839-0000
+26/12/06 11:28:39 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 41359.
+26/12/06 11:28:39 INFO NettyBlockTransferService: Server created on localhost:41359
+26/12/06 11:28:39 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/06 11:28:39 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 41359, None)
+26/12/06 11:28:39 INFO BlockManagerMasterEndpoint: Registering block manager localhost:41359 with 117.0 MiB RAM, BlockManagerId(driver, localhost, 41359, None)
+26/12/06 11:28:39 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 41359, None)
+26/12/06 11:28:39 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 41359, None)
+26/12/06 11:28:39 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261206112839-0000/0 on worker-20261206112833-127.0.0.1-38745 (127.0.0.1:38745) with 1 core(s)
+26/12/06 11:28:39 INFO StandaloneSchedulerBackend: Granted executor ID app-20261206112839-0000/0 on hostPort 127.0.0.1:38745 with 1 core(s), 512.0 MiB RAM
+26/12/06 11:28:40 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261206112839-0000/0 is now RUNNING
+26/12/06 11:28:40 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+事务数=20000, 最小支持度计数=800, 分区数=4
+Spark master=spark://127.0.0.1:7077
+  频繁 1-项集: 60 个
+  频繁 2-项集: 150 个
+  频繁 3-项集: 200 个
+  频繁 4-项集: 150 个
+  频繁 5-项集: 60 个
+  频繁 6-项集: 10 个
+频繁项集总数: 630
+关联规则总数: 3311
+并行运行时间: 41.703 s
+结果已写入: results/spark_itemsets.txt, results/spark_rules.txt

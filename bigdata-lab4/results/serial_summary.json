@@ -1,0 +1,21 @@
+{
+  "implementation": "serial",
+  "transactions": 20000,
+  "distinct_items": 120,
+  "min_support": 0.04,
+  "min_count": 800,
+  "min_confidence": 0.8,
+  "frequent_itemsets": 630,
+  "rules": 3311,
+  "level_counts": {
+    "1": 60,
+    "2": 150,
+    "3": 200,
+    "4": 150,
+    "5": 60,
+    "6": 10
+  },
+  "runtime_sec": 14.108,
+  "itemsets_file": "results/serial_itemsets.txt",
+  "rules_file": "results/serial_rules.txt"
+}
